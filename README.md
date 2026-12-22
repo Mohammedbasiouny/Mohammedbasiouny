@@ -1,15 +1,14 @@
 <h1 align="center">Hi there 👋, I'm Mohamed Basiouny</h1>
 <p align="center">
-  ☁️ ITI Student, Cloud Platform Track | Junior Cloud / DevOps Engineer
+  ☁️ ITI Cloud Platform Track | Junior Cloud / DevOps Engineer
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- ☁️ Graduate of the **Information Technology Institute (ITI)**, Cloud Platform track
-- 🎓 Software Engineering background from **Helwan University, Egypt**
-- 👨‍💻 Full-stack development experience with **Next.js, NestJS, and GraphQL**
+- ☁️ Graduate from **Helwan University, Egypt**
+- 👨‍💻 Full-stack development experience
 - 🔐 Interested in cloud security
 - 🎯 Looking for a **Junior Cloud / DevOps Engineer** role
 
