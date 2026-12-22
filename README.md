@@ -1,31 +1,27 @@
 <h1 align="center">Hi there 👋, I'm Mohamed Basiouny</h1>
 <p align="center">
-  🎓 Software Engineering Student | 💻 Full-Stack Developer | ☁️ Cloud & Cybersecurity Enthusiast
+  ☁️ ITI Student, Cloud Platform Track | Junior Cloud / DevOps Engineer
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🎓 Software Engineering student at **Helwan University, Egypt**
-- 🏅 Certified by **Meta** (Front-End & Android) and **HKUST** (Software Engineering)
-- 👨‍💻 I build full-stack web apps with **Next.js / React**, **NestJS / Node.js**, and **GraphQL**
-- ☁️ Currently learning **AWS**, cloud-native technologies, and DevOps practices
-- 🔐 Passionate about **ethical hacking** and **data protection**
-- 🎯 Aspiring **DevOps/Cloud Engineer** with a security mindset
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/mohamedbasiounyy) or [X](https://x.com/MoBasiouny_)
+- ☁️ Graduate of the **Information Technology Institute (ITI)**, Cloud Platform track
+- 🎓 Software Engineering background from **Helwan University, Egypt**
+- 👨‍💻 Full-stack development experience with **Next.js, NestJS, and GraphQL**
+- 🔐 Interested in cloud security
+- 🎯 Looking for a **Junior Cloud / DevOps Engineer** role
 
 ---
 
 ## 🚀 Tech Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nextjs,angular,nodejs,nestjs,graphql&perline=10" height="50" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,aws,azure,docker,githubactions,git,postman,figma&perline=10" height="50" />
-</div>
+**Cloud & DevOps:** AWS · Azure (basic) · Docker · GitHub Actions · Git
 
-**Security tools:** Wireshark · Kali Linux · Burp Suite
+**Development:** TypeScript · JavaScript · Python · C++ · React · Next.js · NestJS · GraphQL
+
+**Databases:** PostgreSQL · MySQL · Firebase
 
 ---
 
@@ -35,15 +31,14 @@
 |---------|-------------|
 | 🏫 **UDORM - University Dormitory System** | Full-stack housing system with booking, payments, and admin dashboard |
 | 🛒 **Mini E-commerce App** | Built with Next.js, Firebase Auth, and Stripe payments |
-| 📊 **Portfolio Dashboard** | Interactive dashboard with GitHub stats, contributions, and project highlights |
-| 🔐 **CyberTools** *(Planned)* | Python/Linux tools for packet sniffing and data inspection |
 
 > 🧑‍💻 Check out my code on [GitHub](https://github.com/Mohammedbasiouny?tab=repositories)
 
 ---
 
-## 📚 Certifications
+## 📚 Training & Certifications
 
+- ☁️ Information Technology Institute (ITI), Cloud Platform Track
 - 🧠 [Meta Front-End Developer Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/WD7528JYL6DU)
 - 📱 [Meta Android Developer Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/T00EX5V8RVPB)
 - 🌐 [Software Engineering Specialization, HKUST](https://www.coursera.org/account/accomplishments/specialization/CLMHVPKNRVPC)
